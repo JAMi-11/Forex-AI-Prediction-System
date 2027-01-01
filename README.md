@@ -183,7 +183,7 @@ The default Risk/Reward Ratio is:
 ```text
 Forex-AI-Prediction-System/
 │
-├── Forexyyy.ipynb
+├── forex_signal_model.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -228,7 +228,7 @@ MyDrive/
 Open:
 
 ```text
-Forexyyy.ipynb
+forex_signal_model.ipynb
 ```
 
 in Google Colab.
